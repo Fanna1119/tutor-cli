@@ -1,0 +1,790 @@
+{
+  "the mechanics of old analog film cameras": {
+    "methodStats": {
+      "flashcard": {
+        "attempts": 0,
+        "correct": 0,
+        "weight": 1
+      },
+      "cloze": {
+        "attempts": 1,
+        "correct": 0,
+        "weight": 2
+      },
+      "qa": {
+        "attempts": 0,
+        "correct": 0,
+        "weight": 1
+      },
+      "self_explain": {
+        "attempts": 0,
+        "correct": 0,
+        "weight": 1
+      },
+      "quiz": {
+        "attempts": 2,
+        "correct": 1,
+        "weight": 1.25
+      },
+      "matching": {
+        "attempts": 0,
+        "correct": 0,
+        "weight": 1
+      },
+      "sequencing": {
+        "attempts": 0,
+        "correct": 0,
+        "weight": 1
+      }
+    },
+    "difficulty": 1,
+    "cards": [
+      {
+        "id": "q001",
+        "type": "flashcard",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 2,
+        "front": "What is the function of the shutter in an analog film camera?",
+        "back": "The shutter controls the duration that film is exposed to light, determining how long the film captures the image.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q002",
+        "type": "flashcard",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 3,
+        "front": "Define ISO on analog film cameras.",
+        "back": "ISO indicates the film's sensitivity to light; a higher ISO number means greater sensitivity and allows shooting in lower light but with more grain.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q003",
+        "type": "flashcard",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 4,
+        "front": "Explain the role of the reflex mirror in an SLR camera.",
+        "back": "The reflex mirror directs light from the lens up to the optical viewfinder and flips up when the shutter is released to allow film exposure.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q004",
+        "type": "cloze",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 2,
+        "clozeText": "The aperture in a lens is adjusted by the ___ to control light entering the camera.",
+        "clozeAnswer": "diaphragm",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1772289571592,
+        "reviewCount": 1
+      },
+      {
+        "id": "q005",
+        "type": "cloze",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 5,
+        "clozeText": "Reciprocity failure refers to the film's decreased ___ response during very long or very short exposures.",
+        "clozeAnswer": "sensitivity",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q006",
+        "type": "cloze",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 1,
+        "clozeText": "Advancing the film after each shot is done by turning the ___ lever.",
+        "clozeAnswer": "film advance lever",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q007",
+        "type": "qa",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 3,
+        "front": "How does changing the shutter speed affect motion capture in a photograph?",
+        "back": "Faster shutter speeds freeze motion by reducing exposure time, while slower speeds can create motion blur by extending the exposure duration.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q008",
+        "type": "qa",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 4,
+        "front": "Explain how film grain affects image quality and how ISO setting relates to it.",
+        "back": "Higher ISO film has larger grain particles, which increases sensitivity but reduces image sharpness; lower ISO film has finer grain and produces smoother images.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q009",
+        "type": "qa",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 5,
+        "front": "Describe the process of developing black and white film, highlighting the chemical interactions at each stage.",
+        "back": "First, developer converts exposed silver halide crystals into metallic silver. Next, a stop bath halts development. The fixer then removes unexposed silver halide. Finally, the film is washed to remove chemicals and dried.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q010",
+        "type": "self_explain",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 2,
+        "front": "focal plane",
+        "back": "The focal plane is the surface where the lens focuses light to form a sharp image on the film.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q011",
+        "type": "self_explain",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 1,
+        "front": "tripod mount",
+        "back": "The tripod mount is a threaded socket on the camera's base that allows attachment to a tripod for stability.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q012",
+        "type": "self_explain",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 3,
+        "front": "leaf shutter",
+        "back": "A leaf shutter is built into the lens and uses overlapping metal blades that open and close to control exposure time with minimal vibration.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q013",
+        "type": "quiz",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 1,
+        "question": "True or False: A higher f-number means a larger aperture.",
+        "quizType": "tf",
+        "correctAnswer": "false",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1772289344836,
+        "reviewCount": 1
+      },
+      {
+        "id": "q014",
+        "type": "quiz",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 2,
+        "question": "Which component in an SLR camera redirects light to the optical viewfinder?",
+        "quizType": "mcq",
+        "choices": [
+          "Shutter curtain",
+          "Focusing screen",
+          "Reflex mirror",
+          "Pentaprism"
+        ],
+        "correctIndex": 2,
+        "easeFactor": 2.6,
+        "interval": 1,
+        "due": 1772289649738,
+        "reviewCount": 1
+      },
+      {
+        "id": "q015",
+        "type": "quiz",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 4,
+        "question": "What is the name of the measurement system that quantifies film speed or sensitivity to light?",
+        "quizType": "short",
+        "correctAnswer": "ISO",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q016",
+        "type": "matching",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 2,
+        "question": "Match each film format to its frame size",
+        "terms": [
+          "35mm",
+          "Medium format",
+          "Large format",
+          "APS"
+        ],
+        "definitions": [
+          "24×36 mm",
+          "6×6 cm",
+          "4×5 in",
+          "17×24 mm"
+        ],
+        "correctPairs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q017",
+        "type": "matching",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 3,
+        "question": "Match the camera parts to their function",
+        "terms": [
+          "Aperture",
+          "Shutter",
+          "Viewfinder",
+          "Film advance lever"
+        ],
+        "definitions": [
+          "Controls how light enters lens and depth of field",
+          "Opens to expose film for set duration",
+          "Lets photographer compose the shot",
+          "Advances film to next frame"
+        ],
+        "correctPairs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q018",
+        "type": "matching",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 5,
+        "question": "Match each chemical in black and white development to its role",
+        "terms": [
+          "Developer",
+          "Stop bath",
+          "Fixer",
+          "Wetting agent",
+          "Hypo clearing agent"
+        ],
+        "definitions": [
+          "Stops the development process",
+          "Converts exposed silver halide to metallic silver",
+          "Removes unexposed silver halide",
+          "Reduces processing time between fixer and wash",
+          "Prevents water spots during drying"
+        ],
+        "correctPairs": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q019",
+        "type": "sequencing",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 3,
+        "question": "Order the steps of taking a photo on a manual film SLR camera",
+        "items": [
+          "Set exposure settings",
+          "Compose shot in viewfinder",
+          "Advance film",
+          "Release shutter"
+        ],
+        "correctOrder": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q020",
+        "type": "sequencing",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 4,
+        "question": "Sequence the steps for loading 35mm film into an SLR",
+        "items": [
+          "Close the back and check knob",
+          "Insert film leader into take-up spool",
+          "Pull up rewind knob to open back",
+          "Place film canister in chamber",
+          "Advance film and ensure sprocket engagement"
+        ],
+        "correctOrder": [
+          2,
+          3,
+          1,
+          4,
+          0
+        ],
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q021",
+        "type": "sequencing",
+        "topic": "the mechanics of old analog film cameras",
+        "difficulty": 5,
+        "question": "Arrange the stages of black and white film development",
+        "items": [
+          "Drying",
+          "Developing",
+          "Stop bath",
+          "Fixing",
+          "Washing"
+        ],
+        "correctOrder": [
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      }
+    ]
+  },
+  "how to flirt with women and be seductive": {
+    "methodStats": {
+      "flashcard": {
+        "attempts": 1,
+        "correct": 1,
+        "weight": 0.5
+      },
+      "cloze": {
+        "attempts": 1,
+        "correct": 0,
+        "weight": 2
+      },
+      "qa": {
+        "attempts": 2,
+        "correct": 1,
+        "weight": 1.25
+      },
+      "self_explain": {
+        "attempts": 1,
+        "correct": 0,
+        "weight": 2
+      },
+      "quiz": {
+        "attempts": 1,
+        "correct": 1,
+        "weight": 0.5
+      },
+      "matching": {
+        "attempts": 0,
+        "correct": 0,
+        "weight": 1
+      },
+      "sequencing": {
+        "attempts": 2,
+        "correct": 0,
+        "weight": 2
+      }
+    },
+    "difficulty": 1,
+    "cards": [
+      {
+        "id": "q001",
+        "type": "flashcard",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 2,
+        "front": "What is the importance of maintaining eye contact when flirting?",
+        "back": "It demonstrates confidence, shows genuine interest, and helps build a connection.",
+        "easeFactor": 2.6,
+        "interval": 1,
+        "due": 1772294635198,
+        "reviewCount": 1
+      },
+      {
+        "id": "q002",
+        "type": "flashcard",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 3,
+        "front": "Define 'light teasing' in a flirting context.",
+        "back": "Light teasing is playful banter that gently pokes fun in a respectful way to build rapport and sexual tension.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q003",
+        "type": "flashcard",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 4,
+        "front": "What role does body language play in being seductive?",
+        "back": "Body language conveys confidence, openness, and attraction without words, and can reinforce verbal messages.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q004",
+        "type": "cloze",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 1,
+        "clozeText": "Effective flirting often starts with a genuine ___.",
+        "clozeAnswer": "compliment",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1772294100362,
+        "reviewCount": 1
+      },
+      {
+        "id": "q005",
+        "type": "cloze",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 2,
+        "clozeText": "Positive and open body ___ can make you more approachable.",
+        "clozeAnswer": "language",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q006",
+        "type": "cloze",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 2,
+        "clozeText": "Using a playful ___ can help establish rapport.",
+        "clozeAnswer": "tease",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q007",
+        "type": "qa",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 4,
+        "front": "How can mirroring body language increase attraction when flirting?",
+        "back": "Mirroring body language creates subconscious rapport by signaling similarity and comfort, which makes interactions feel more harmonious and attractive.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1772294267583,
+        "reviewCount": 1
+      },
+      {
+        "id": "q008",
+        "type": "qa",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 5,
+        "front": "Explain the importance of authentic compliments in seduction.",
+        "back": "Authentic compliments show genuine appreciation, boost her confidence, and demonstrate that you notice and value her unique qualities, deepening emotional connection.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1772294445561,
+        "reviewCount": 1
+      },
+      {
+        "id": "q009",
+        "type": "qa",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 3,
+        "front": "How should you handle rejection gracefully?",
+        "back": "Acknowledge her feelings politely, thank her for honesty, maintain composure, and move on respectfully without pressuring or resentment.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q010",
+        "type": "self_explain",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 2,
+        "front": "Open-ended questions",
+        "back": "Questions that require more than yes/no answers, encouraging deeper conversation and showing genuine interest.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1772294553589,
+        "reviewCount": 1
+      },
+      {
+        "id": "q011",
+        "type": "self_explain",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 2,
+        "front": "Push-pull technique",
+        "back": "A flirting strategy where you alternate between showing interest and slight disinterest to create tension and intrigue.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q012",
+        "type": "self_explain",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 3,
+        "front": "Subtle physical touch",
+        "back": "Light, appropriate touches on the arm or shoulder to build comfort and rapport without overstepping boundaries.",
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q013",
+        "type": "quiz",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 1,
+        "question": "True or False: Maintaining closed body language is effective for showing openness.",
+        "quizType": "tf",
+        "correctAnswer": "false",
+        "choices": [],
+        "correctIndex": null,
+        "easeFactor": 2.6,
+        "interval": 1,
+        "due": 1772294044867,
+        "reviewCount": 1
+      },
+      {
+        "id": "q014",
+        "type": "quiz",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 3,
+        "question": "Which of the following is NOT recommended when initiating a conversation with a woman?",
+        "quizType": "mcq",
+        "choices": [
+          "Asking open-ended questions",
+          "Maintaining eye contact",
+          "Complimenting her appearance sincerely",
+          "Reciting a memorized pickup line"
+        ],
+        "correctIndex": 3,
+        "correctAnswer": null,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q015",
+        "type": "quiz",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 4,
+        "question": "Name two non-verbal cues that can convey confidence.",
+        "quizType": "short",
+        "correctAnswer": "Upright posture and steady eye contact",
+        "choices": [],
+        "correctIndex": null,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q016",
+        "type": "matching",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 2,
+        "question": "Match each term to its definition.",
+        "terms": [
+          "Eye contact",
+          "Compliment",
+          "Mirroring",
+          "Open body language"
+        ],
+        "definitions": [
+          "Looking directly into someone's eyes to show interest",
+          "Praising someone's qualities genuinely",
+          "Subconsciously copying posture and gestures",
+          "Positions that are relaxed and non-defensive"
+        ],
+        "correctPairs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q017",
+        "type": "matching",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 3,
+        "question": "Match each flirting strategy to its definition.",
+        "terms": [
+          "Teasing",
+          "Active listening",
+          "Push-pull",
+          "Subtle touch"
+        ],
+        "definitions": [
+          "Playful banter to create attraction",
+          "Fully concentrating and responding to what she says",
+          "Alternating interest to build tension",
+          "Light physical contact to build comfort"
+        ],
+        "correctPairs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q018",
+        "type": "matching",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 4,
+        "question": "Match each stage to its description.",
+        "terms": [
+          "Approach",
+          "Engage",
+          "Escalate",
+          "Exit"
+        ],
+        "definitions": [
+          "Making initial contact",
+          "Initiating meaningful conversation",
+          "Increasing intimacy through touch",
+          "Gracefully ending interaction"
+        ],
+        "correctPairs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      },
+      {
+        "id": "q019",
+        "type": "sequencing",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 1,
+        "question": "Order the steps of initiating a conversation.",
+        "items": [
+          "Listen actively",
+          "Smile warmly",
+          "Approach with confidence",
+          "Open with a playful question"
+        ],
+        "correctOrder": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "easeFactor": 2.3600000000000003,
+        "interval": 1,
+        "due": 1772294019234,
+        "reviewCount": 1
+      },
+      {
+        "id": "q020",
+        "type": "sequencing",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 3,
+        "question": "Order the steps to build rapport.",
+        "items": [
+          "Use appropriate humor",
+          "Mirror body language",
+          "Practice active listening",
+          "Ask open-ended questions"
+        ],
+        "correctOrder": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1772294483573,
+        "reviewCount": 1
+      },
+      {
+        "id": "q021",
+        "type": "sequencing",
+        "topic": "how to flirt with women and be seductive",
+        "difficulty": 5,
+        "question": "Order the stages of the seduction process.",
+        "items": [
+          "Create attraction",
+          "Maintain interest",
+          "Build comfort",
+          "Escalate physically",
+          "Establish connection"
+        ],
+        "correctOrder": [
+          4,
+          0,
+          2,
+          3,
+          1
+        ],
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 0,
+        "reviewCount": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,1406 @@
+{
+  "the mechanics of old analog film cameras": [
+    {
+      "id": "q001",
+      "type": "flashcard",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 2,
+      "front": "What is the function of the shutter in an analog film camera?",
+      "back": "The shutter controls the duration that film is exposed to light, determining how long the film captures the image.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q002",
+      "type": "flashcard",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 3,
+      "front": "Define ISO on analog film cameras.",
+      "back": "ISO indicates the film's sensitivity to light; a higher ISO number means greater sensitivity and allows shooting in lower light but with more grain.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q003",
+      "type": "flashcard",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 4,
+      "front": "Explain the role of the reflex mirror in an SLR camera.",
+      "back": "The reflex mirror directs light from the lens up to the optical viewfinder and flips up when the shutter is released to allow film exposure.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q004",
+      "type": "cloze",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 2,
+      "clozeText": "The aperture in a lens is adjusted by the ___ to control light entering the camera.",
+      "clozeAnswer": "diaphragm",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q005",
+      "type": "cloze",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 5,
+      "clozeText": "Reciprocity failure refers to the film's decreased ___ response during very long or very short exposures.",
+      "clozeAnswer": "sensitivity",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q006",
+      "type": "cloze",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 1,
+      "clozeText": "Advancing the film after each shot is done by turning the ___ lever.",
+      "clozeAnswer": "film advance lever",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q007",
+      "type": "qa",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 3,
+      "front": "How does changing the shutter speed affect motion capture in a photograph?",
+      "back": "Faster shutter speeds freeze motion by reducing exposure time, while slower speeds can create motion blur by extending the exposure duration.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q008",
+      "type": "qa",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 4,
+      "front": "Explain how film grain affects image quality and how ISO setting relates to it.",
+      "back": "Higher ISO film has larger grain particles, which increases sensitivity but reduces image sharpness; lower ISO film has finer grain and produces smoother images.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q009",
+      "type": "qa",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 5,
+      "front": "Describe the process of developing black and white film, highlighting the chemical interactions at each stage.",
+      "back": "First, developer converts exposed silver halide crystals into metallic silver. Next, a stop bath halts development. The fixer then removes unexposed silver halide. Finally, the film is washed to remove chemicals and dried.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q010",
+      "type": "self_explain",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 2,
+      "front": "focal plane",
+      "back": "The focal plane is the surface where the lens focuses light to form a sharp image on the film.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q011",
+      "type": "self_explain",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 1,
+      "front": "tripod mount",
+      "back": "The tripod mount is a threaded socket on the camera's base that allows attachment to a tripod for stability.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q012",
+      "type": "self_explain",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 3,
+      "front": "leaf shutter",
+      "back": "A leaf shutter is built into the lens and uses overlapping metal blades that open and close to control exposure time with minimal vibration.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q013",
+      "type": "quiz",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 1,
+      "question": "True or False: A higher f-number means a larger aperture.",
+      "quizType": "tf",
+      "correctAnswer": "false",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q014",
+      "type": "quiz",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 2,
+      "question": "Which component in an SLR camera redirects light to the optical viewfinder?",
+      "quizType": "mcq",
+      "choices": [
+        "Shutter curtain",
+        "Focusing screen",
+        "Reflex mirror",
+        "Pentaprism"
+      ],
+      "correctIndex": 2,
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q015",
+      "type": "quiz",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 4,
+      "question": "What is the name of the measurement system that quantifies film speed or sensitivity to light?",
+      "quizType": "short",
+      "correctAnswer": "ISO",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q016",
+      "type": "matching",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 2,
+      "question": "Match each film format to its frame size",
+      "terms": [
+        "35mm",
+        "Medium format",
+        "Large format",
+        "APS"
+      ],
+      "definitions": [
+        "24×36 mm",
+        "6×6 cm",
+        "4×5 in",
+        "17×24 mm"
+      ],
+      "correctPairs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q017",
+      "type": "matching",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 3,
+      "question": "Match the camera parts to their function",
+      "terms": [
+        "Aperture",
+        "Shutter",
+        "Viewfinder",
+        "Film advance lever"
+      ],
+      "definitions": [
+        "Controls how light enters lens and depth of field",
+        "Opens to expose film for set duration",
+        "Lets photographer compose the shot",
+        "Advances film to next frame"
+      ],
+      "correctPairs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q018",
+      "type": "matching",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 5,
+      "question": "Match each chemical in black and white development to its role",
+      "terms": [
+        "Developer",
+        "Stop bath",
+        "Fixer",
+        "Wetting agent",
+        "Hypo clearing agent"
+      ],
+      "definitions": [
+        "Stops the development process",
+        "Converts exposed silver halide to metallic silver",
+        "Removes unexposed silver halide",
+        "Reduces processing time between fixer and wash",
+        "Prevents water spots during drying"
+      ],
+      "correctPairs": [
+        1,
+        0,
+        2,
+        4,
+        3
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q019",
+      "type": "sequencing",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 3,
+      "question": "Order the steps of taking a photo on a manual film SLR camera",
+      "items": [
+        "Set exposure settings",
+        "Compose shot in viewfinder",
+        "Advance film",
+        "Release shutter"
+      ],
+      "correctOrder": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q020",
+      "type": "sequencing",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 4,
+      "question": "Sequence the steps for loading 35mm film into an SLR",
+      "items": [
+        "Close the back and check knob",
+        "Insert film leader into take-up spool",
+        "Pull up rewind knob to open back",
+        "Place film canister in chamber",
+        "Advance film and ensure sprocket engagement"
+      ],
+      "correctOrder": [
+        2,
+        3,
+        1,
+        4,
+        0
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q021",
+      "type": "sequencing",
+      "topic": "the mechanics of old analog film cameras",
+      "difficulty": 5,
+      "question": "Arrange the stages of black and white film development",
+      "items": [
+        "Drying",
+        "Developing",
+        "Stop bath",
+        "Fixing",
+        "Washing"
+      ],
+      "correctOrder": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    }
+  ],
+  "mechanics of good body posture": [
+    {
+      "id": "q001",
+      "type": "flashcard",
+      "topic": "mechanics of good body posture",
+      "difficulty": 1,
+      "front": "What is good body posture?",
+      "back": "Alignment of the ears, shoulders, hips, knees, and ankles in a straight line while maintaining the natural curves of the spine.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q002",
+      "type": "flashcard",
+      "topic": "mechanics of good body posture",
+      "difficulty": 2,
+      "front": "Which major muscle groups support proper posture?",
+      "back": "The core muscles (abdominals and obliques), erector spinae (back extensors), gluteal muscles, and shoulder stabilizers (trapezius and rhomboids).",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q003",
+      "type": "flashcard",
+      "topic": "mechanics of good body posture",
+      "difficulty": 3,
+      "front": "Name a common consequence of poor posture.",
+      "back": "Chronic back and neck pain caused by muscle imbalance and increased stress on spinal structures.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q004",
+      "type": "cloze",
+      "topic": "mechanics of good body posture",
+      "difficulty": 2,
+      "clozeText": "The natural curvature of the lower back is known as ___.",
+      "clozeAnswer": "lordosis",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q005",
+      "type": "cloze",
+      "topic": "mechanics of good body posture",
+      "difficulty": 3,
+      "clozeText": "When standing, the shoulders should be ___ and relaxed.",
+      "clozeAnswer": "level",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q006",
+      "type": "cloze",
+      "topic": "mechanics of good body posture",
+      "difficulty": 4,
+      "clozeText": "A mattress that is too ___ can lead to spinal misalignment during sleep.",
+      "clozeAnswer": "soft",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q007",
+      "type": "qa",
+      "topic": "mechanics of good body posture",
+      "difficulty": 3,
+      "front": "Explain why ergonomics is important for maintaining good posture at a workstation.",
+      "back": "Ergonomics customizes the workspace to fit the user's body, reducing strain on muscles and joints by ensuring proper chair height, monitor placement, and keyboard position, which helps maintain neutral spinal alignment and prevents fatigue and injury.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q008",
+      "type": "qa",
+      "topic": "mechanics of good body posture",
+      "difficulty": 4,
+      "front": "How does core strength influence spinal alignment?",
+      "back": "A strong core stabilizes the pelvis and lower back, supports the natural lumbar curve, distributes loads evenly across the spine, and minimizes excessive anterior or posterior tilting, thus maintaining proper posture.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q009",
+      "type": "qa",
+      "topic": "mechanics of good body posture",
+      "difficulty": 5,
+      "front": "Describe the long-term effects of prolonged sitting on posture.",
+      "back": "Prolonged sitting can lead to muscle imbalances, weakened glutes and core, tightened hip flexors, forward head posture, rounded shoulders, increased lumbar stress, and a higher risk of chronic pain and spinal degeneration.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q010",
+      "type": "self_explain",
+      "topic": "mechanics of good body posture",
+      "difficulty": 2,
+      "front": "Neutral spine",
+      "back": "The alignment of the spine where its three natural curves (cervical, thoracic, lumbar) are in optimal position, minimizing stress on vertebral structures and surrounding muscles.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q011",
+      "type": "self_explain",
+      "topic": "mechanics of good body posture",
+      "difficulty": 3,
+      "front": "Postural muscles",
+      "back": "Muscles that support and maintain the body's alignment over prolonged periods, including the erector spinae, multifidus, trapezius, rhomboids, abdominals, and gluteals.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q012",
+      "type": "self_explain",
+      "topic": "mechanics of good body posture",
+      "difficulty": 4,
+      "front": "Ergonomic chair",
+      "back": "A chair designed to support the body's natural posture by offering adjustable seat height, lumbar support, armrests, and backrest angle to reduce musculoskeletal strain.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q013",
+      "type": "quiz",
+      "topic": "mechanics of good body posture",
+      "difficulty": 1,
+      "question": "What is the recommended angle between the thighs and torso when sitting for optimal posture?",
+      "quizType": "mcq",
+      "choices": [
+        "90 degrees",
+        "45 degrees",
+        "110 degrees",
+        "135 degrees"
+      ],
+      "correctIndex": 0,
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q014",
+      "type": "quiz",
+      "topic": "mechanics of good body posture",
+      "difficulty": 2,
+      "question": "True or False: Slouching reduces stress on the spine.",
+      "quizType": "tf",
+      "correctAnswer": "false",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q015",
+      "type": "quiz",
+      "topic": "mechanics of good body posture",
+      "difficulty": 3,
+      "question": "Which muscle group is primarily responsible for maintaining an upright posture?",
+      "quizType": "short",
+      "correctAnswer": "erector spinae",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q016",
+      "type": "matching",
+      "topic": "mechanics of good body posture",
+      "difficulty": 2,
+      "question": "Match each spinal curve term to its definition.",
+      "terms": [
+        "Lordosis",
+        "Kyphosis",
+        "Scoliosis",
+        "Neutral Spine"
+      ],
+      "definitions": [
+        "Excessive inward curve of the lower back",
+        "Excessive outward curve of the upper back",
+        "Lateral curvature of the spine",
+        "Proper spinal alignment without abnormal curves"
+      ],
+      "correctPairs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q017",
+      "type": "matching",
+      "topic": "mechanics of good body posture",
+      "difficulty": 4,
+      "question": "Match the muscle to its role in posture.",
+      "terms": [
+        "Erector Spinae",
+        "Rectus Abdominis",
+        "Trapezius",
+        "Gluteus Maximus"
+      ],
+      "definitions": [
+        "Maintains extension of the spine",
+        "Flexes the spine and stabilizes the core",
+        "Supports the shoulder girdle and neck posture",
+        "Extends the hip and stabilizes the pelvis"
+      ],
+      "correctPairs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q018",
+      "type": "matching",
+      "topic": "mechanics of good body posture",
+      "difficulty": 5,
+      "question": "Match the postural issue to its description.",
+      "terms": [
+        "Forward Head",
+        "Rounded Shoulders",
+        "Anterior Pelvic Tilt",
+        "Flat Back"
+      ],
+      "definitions": [
+        "Head juts forward from the neutral position",
+        "Shoulders roll forward causing chest compression",
+        "Pelvis tilts forward increasing lumbar curve",
+        "Loss of natural spinal curves flattening the back"
+      ],
+      "correctPairs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q019",
+      "type": "sequencing",
+      "topic": "mechanics of good body posture",
+      "difficulty": 3,
+      "question": "Order the steps to ergonomically adjust your office chair.",
+      "items": [
+        "Adjust lumbar support",
+        "Adjust monitor height",
+        "Adjust armrest height",
+        "Adjust seat height"
+      ],
+      "correctOrder": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q020",
+      "type": "sequencing",
+      "topic": "mechanics of good body posture",
+      "difficulty": 4,
+      "question": "Order the steps for a simple posture self-check against a wall.",
+      "items": [
+        "Check the gap between your lower back and the wall",
+        "Relax your shoulders down away from your ears",
+        "Ensure your feet are about 6 inches from the wall",
+        "Stand with your heels, buttocks, shoulders, and head touching the wall"
+      ],
+      "correctOrder": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q021",
+      "type": "sequencing",
+      "topic": "mechanics of good body posture",
+      "difficulty": 5,
+      "question": "Order the stretches to improve posture.",
+      "items": [
+        "Chest stretch",
+        "Chin tucks",
+        "Spinal twists",
+        "Hip flexor stretch"
+      ],
+      "correctOrder": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    }
+  ],
+  "how to flirt with women and be seductive": [
+    {
+      "id": "q001",
+      "type": "flashcard",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 2,
+      "front": "What is the importance of maintaining eye contact when flirting?",
+      "back": "It demonstrates confidence, shows genuine interest, and helps build a connection.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q002",
+      "type": "flashcard",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 3,
+      "front": "Define 'light teasing' in a flirting context.",
+      "back": "Light teasing is playful banter that gently pokes fun in a respectful way to build rapport and sexual tension.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q003",
+      "type": "flashcard",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 4,
+      "front": "What role does body language play in being seductive?",
+      "back": "Body language conveys confidence, openness, and attraction without words, and can reinforce verbal messages.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q004",
+      "type": "cloze",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 1,
+      "clozeText": "Effective flirting often starts with a genuine ___.",
+      "clozeAnswer": "compliment",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q005",
+      "type": "cloze",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 2,
+      "clozeText": "Positive and open body ___ can make you more approachable.",
+      "clozeAnswer": "language",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q006",
+      "type": "cloze",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 2,
+      "clozeText": "Using a playful ___ can help establish rapport.",
+      "clozeAnswer": "tease",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q007",
+      "type": "qa",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 4,
+      "front": "How can mirroring body language increase attraction when flirting?",
+      "back": "Mirroring body language creates subconscious rapport by signaling similarity and comfort, which makes interactions feel more harmonious and attractive.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q008",
+      "type": "qa",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 5,
+      "front": "Explain the importance of authentic compliments in seduction.",
+      "back": "Authentic compliments show genuine appreciation, boost her confidence, and demonstrate that you notice and value her unique qualities, deepening emotional connection.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q009",
+      "type": "qa",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 3,
+      "front": "How should you handle rejection gracefully?",
+      "back": "Acknowledge her feelings politely, thank her for honesty, maintain composure, and move on respectfully without pressuring or resentment.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q010",
+      "type": "self_explain",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 2,
+      "front": "Open-ended questions",
+      "back": "Questions that require more than yes/no answers, encouraging deeper conversation and showing genuine interest.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q011",
+      "type": "self_explain",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 2,
+      "front": "Push-pull technique",
+      "back": "A flirting strategy where you alternate between showing interest and slight disinterest to create tension and intrigue.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q012",
+      "type": "self_explain",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 3,
+      "front": "Subtle physical touch",
+      "back": "Light, appropriate touches on the arm or shoulder to build comfort and rapport without overstepping boundaries.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q013",
+      "type": "quiz",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 1,
+      "question": "True or False: Maintaining closed body language is effective for showing openness.",
+      "quizType": "tf",
+      "correctAnswer": "false",
+      "choices": [],
+      "correctIndex": null,
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q014",
+      "type": "quiz",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 3,
+      "question": "Which of the following is NOT recommended when initiating a conversation with a woman?",
+      "quizType": "mcq",
+      "choices": [
+        "Asking open-ended questions",
+        "Maintaining eye contact",
+        "Complimenting her appearance sincerely",
+        "Reciting a memorized pickup line"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": null,
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q015",
+      "type": "quiz",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 4,
+      "question": "Name two non-verbal cues that can convey confidence.",
+      "quizType": "short",
+      "correctAnswer": "Upright posture and steady eye contact",
+      "choices": [],
+      "correctIndex": null,
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q016",
+      "type": "matching",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 2,
+      "question": "Match each term to its definition.",
+      "terms": [
+        "Eye contact",
+        "Compliment",
+        "Mirroring",
+        "Open body language"
+      ],
+      "definitions": [
+        "Looking directly into someone's eyes to show interest",
+        "Praising someone's qualities genuinely",
+        "Subconsciously copying posture and gestures",
+        "Positions that are relaxed and non-defensive"
+      ],
+      "correctPairs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q017",
+      "type": "matching",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 3,
+      "question": "Match each flirting strategy to its definition.",
+      "terms": [
+        "Teasing",
+        "Active listening",
+        "Push-pull",
+        "Subtle touch"
+      ],
+      "definitions": [
+        "Playful banter to create attraction",
+        "Fully concentrating and responding to what she says",
+        "Alternating interest to build tension",
+        "Light physical contact to build comfort"
+      ],
+      "correctPairs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q018",
+      "type": "matching",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 4,
+      "question": "Match each stage to its description.",
+      "terms": [
+        "Approach",
+        "Engage",
+        "Escalate",
+        "Exit"
+      ],
+      "definitions": [
+        "Making initial contact",
+        "Initiating meaningful conversation",
+        "Increasing intimacy through touch",
+        "Gracefully ending interaction"
+      ],
+      "correctPairs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q019",
+      "type": "sequencing",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 1,
+      "question": "Order the steps of initiating a conversation.",
+      "items": [
+        "Listen actively",
+        "Smile warmly",
+        "Approach with confidence",
+        "Open with a playful question"
+      ],
+      "correctOrder": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q020",
+      "type": "sequencing",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 3,
+      "question": "Order the steps to build rapport.",
+      "items": [
+        "Use appropriate humor",
+        "Mirror body language",
+        "Practice active listening",
+        "Ask open-ended questions"
+      ],
+      "correctOrder": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q021",
+      "type": "sequencing",
+      "topic": "how to flirt with women and be seductive",
+      "difficulty": 5,
+      "question": "Order the stages of the seduction process.",
+      "items": [
+        "Create attraction",
+        "Maintain interest",
+        "Build comfort",
+        "Escalate physically",
+        "Establish connection"
+      ],
+      "correctOrder": [
+        4,
+        0,
+        2,
+        3,
+        1
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    }
+  ],
+  "48 laws of power": [
+    {
+      "id": "q001",
+      "type": "flashcard",
+      "topic": "48 laws of power",
+      "difficulty": 2,
+      "front": "What is the core maxim of Law 1 in the 48 Laws of Power?",
+      "back": "Never outshine the master: make those above you feel superior and avoid drawing unnecessary attention to your talents.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q002",
+      "type": "flashcard",
+      "topic": "48 laws of power",
+      "difficulty": 3,
+      "front": "Summarize Law 15: Crush Your Enemy Totally.",
+      "back": "Do not leave any route of escape; eliminate rivals completely to prevent future threats and ensure your position is unchallenged.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q003",
+      "type": "flashcard",
+      "topic": "48 laws of power",
+      "difficulty": 4,
+      "front": "Explain the principle behind Law 33: Discover Each Man's Thumbscrew.",
+      "back": "Identify people's deepest needs, wants, and insecurities to gain leverage and influence over their decisions and actions.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q004",
+      "type": "cloze",
+      "topic": "48 laws of power",
+      "difficulty": 1,
+      "clozeText": "Law 3 teaches you to always keep your ___ hidden until the right moment.",
+      "clozeAnswer": "intentions",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q005",
+      "type": "cloze",
+      "topic": "48 laws of power",
+      "difficulty": 2,
+      "clozeText": "According to Law 16, strategic ___ can make your presence more valued.",
+      "clozeAnswer": "absence",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q006",
+      "type": "cloze",
+      "topic": "48 laws of power",
+      "difficulty": 2,
+      "clozeText": "Law 40 warns that nothing is truly ___.",
+      "clozeAnswer": "free",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q007",
+      "type": "qa",
+      "topic": "48 laws of power",
+      "difficulty": 3,
+      "front": "How does Law 6 'Court Attention at All Costs' suggest you maintain visibility in a competitive environment?",
+      "back": "By using bold, memorable actions, styling yourself distinctively, embracing controversy when it benefits you, and never letting your presence fade into the background.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q008",
+      "type": "qa",
+      "topic": "48 laws of power",
+      "difficulty": 4,
+      "front": "Analyze the risks and benefits of applying Law 7 'Get others to do the work for you, but always take the credit'.",
+      "back": "Risks include resentment, loss of trust, and potential backlash; benefits include efficiency, delegation of expertise, and enhanced reputation if managed discreetly and credited strategically.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q009",
+      "type": "qa",
+      "topic": "48 laws of power",
+      "difficulty": 3,
+      "front": "Discuss how Law 23 'Concentrate your forces' can be applied in modern business strategy.",
+      "back": "Focus resources on core competencies or key markets to maximize impact, avoid overextension, and secure decisive victories rather than dispersing efforts across too many fronts.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q010",
+      "type": "self_explain",
+      "topic": "48 laws of power",
+      "difficulty": 2,
+      "front": "Law 12: Use selective honesty and generosity to disarm your victim",
+      "back": "Explain how strategic acts of honesty and calculated generosity can lower defenses and build trust, making people more susceptible to your influence.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q011",
+      "type": "self_explain",
+      "topic": "48 laws of power",
+      "difficulty": 3,
+      "front": "Law 27: Play on people's need to believe to create a cultlike following",
+      "back": "Explain how promising extraordinary visions and appealing to faith can generate devoted support beyond rational calculation.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q012",
+      "type": "self_explain",
+      "topic": "48 laws of power",
+      "difficulty": 3,
+      "front": "Law 45: Preach the need for change, but never reform too much at once",
+      "back": "Describe why gradual reform maintains stability and prevents backlash while still presenting you as a progressive leader.",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q013",
+      "type": "quiz",
+      "topic": "48 laws of power",
+      "difficulty": 2,
+      "question": "Which law advises you to control the options people have to force them into choices that benefit you?",
+      "quizType": "mcq",
+      "choices": [
+        "Law 1",
+        "Law 3",
+        "Law 31",
+        "Law 7"
+      ],
+      "correctIndex": 2,
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q014",
+      "type": "quiz",
+      "topic": "48 laws of power",
+      "difficulty": 1,
+      "question": "True or False: Law 20 recommends ignoring the opinions of others to avoid being influenced.",
+      "quizType": "tf",
+      "correctAnswer": "false",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q015",
+      "type": "quiz",
+      "topic": "48 laws of power",
+      "difficulty": 2,
+      "question": "According to Law 48, what quality should you adopt to be unpredictable?",
+      "quizType": "short",
+      "correctAnswer": "formlessness",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q016",
+      "type": "matching",
+      "topic": "48 laws of power",
+      "difficulty": 2,
+      "question": "Match each law number to its principle",
+      "terms": [
+        "Law 3",
+        "Law 4",
+        "Law 6",
+        "Law 7"
+      ],
+      "definitions": [
+        "Always say less than necessary",
+        "Get others to do the work for you, but always take the credit",
+        "Court attention at all costs",
+        "Conceal your intentions"
+      ],
+      "correctPairs": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q017",
+      "type": "matching",
+      "topic": "48 laws of power",
+      "difficulty": 3,
+      "question": "Match each law to its strategy",
+      "terms": [
+        "Law 16",
+        "Law 25",
+        "Law 35",
+        "Law 48"
+      ],
+      "definitions": [
+        "Use absence to increase respect and honor",
+        "Assume formlessness",
+        "Re-create yourself",
+        "Master the art of timing"
+      ],
+      "correctPairs": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q018",
+      "type": "matching",
+      "topic": "48 laws of power",
+      "difficulty": 2,
+      "question": "Match the law number to its tagline",
+      "terms": [
+        "Law 1",
+        "Law 2",
+        "Law 30",
+        "Law 23"
+      ],
+      "definitions": [
+        "Concentrate your forces",
+        "Make your accomplishments seem effortless",
+        "Beware of friends—they will betray you more quickly",
+        "Never outshine the master"
+      ],
+      "correctPairs": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q019",
+      "type": "sequencing",
+      "topic": "48 laws of power",
+      "difficulty": 3,
+      "question": "Order the stages to conceal your intentions (Law 3)",
+      "items": [
+        "Guide people down a false path",
+        "Define your true goal",
+        "Keep intentions secret",
+        "Create decoy plans"
+      ],
+      "correctOrder": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q020",
+      "type": "sequencing",
+      "topic": "48 laws of power",
+      "difficulty": 2,
+      "question": "Order the steps to court attention effectively (Law 6)",
+      "items": [
+        "Create a bold spectacle",
+        "Use unexpected actions",
+        "Maintain consistent visibility",
+        "Develop a unique personal style"
+      ],
+      "correctOrder": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    },
+    {
+      "id": "q021",
+      "type": "sequencing",
+      "topic": "48 laws of power",
+      "difficulty": 4,
+      "question": "Sequence the actions to crush your enemy totally (Law 15)",
+      "items": [
+        "Cut off their allies",
+        "Ensure no escape routes",
+        "Attack decisively",
+        "Isolate the enemy",
+        "Consolidate power afterwards"
+      ],
+      "correctOrder": [
+        3,
+        0,
+        2,
+        1,
+        4
+      ],
+      "easeFactor": 2.5,
+      "interval": 1,
+      "due": 0,
+      "reviewCount": 0
+    }
+  ]
+}
